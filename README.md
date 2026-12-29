@@ -1,5 +1,8 @@
 # Sea
 
+This is the source of the whole Boater Town plugin: swimming, boats and ships, waves, wakes, fishing, anchors,
+diving suits, water physics for cars and the ship's helm.
+
 Swimming on foot, and boats that float.
 
 **Swimming.** The character floats in the water instead of walking on the bottom:
